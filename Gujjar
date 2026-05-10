@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Portfolio</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Iqra Portfolio Website</h1>
+    </header>
+
+    <hr>
+
+    <nav>
+        <a href="#">Home</a> |
+        <a href="#">About</a> |
+        <a href="#">Contact</a>
+    </nav>
+
+    <hr>
+
+    <section>
+        <h2>About Me</h2>
+
+        <p>
+            My name is Iqra.
+            I am learning web development.
+        </p>
+    </section>
+
+    <section>
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>Graphic Design</li>
+            <li>HTML</li>
+            <li>Presentation Design</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>Made by Iqra © 2026</p>
+    </footer>
+
+</body>
+
+</html>
